@@ -12,7 +12,7 @@ class HomeLoadingState extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Header loading
+
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
@@ -36,7 +36,7 @@ class HomeLoadingState extends StatelessWidget {
           SizedBox(height: 10.h),
           ShimmerLoading(width: 100.w, height: 20.h),
           SizedBox(height: 10.h),
-          // Grid loading
+
           Expanded(
             child: GridView.builder(
               gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(

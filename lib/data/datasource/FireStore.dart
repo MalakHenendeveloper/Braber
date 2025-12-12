@@ -3,7 +3,7 @@ import 'package:braber/data/model/User.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class FireStore {
-  //User
+
   static CollectionReference<UserModel> createCollection() {
     return FirebaseFirestore.instance
         .collection('My User')
@@ -22,7 +22,6 @@ class FireStore {
     return document.data();
   }
 
-  //Booking
   static CollectionReference<Booking> createBooking() {
     return FirebaseFirestore.instance
         .collection('Booking')
@@ -37,8 +36,6 @@ class FireStore {
     await docs.set(book);
     return book;
   }
-
-
 
 
   static Stream<QuerySnapshot<Booking>> getbooking() {

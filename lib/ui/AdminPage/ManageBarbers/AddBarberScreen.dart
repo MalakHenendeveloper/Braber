@@ -187,7 +187,7 @@ class _AddBarberScreenState extends State<AddBarberScreen> {
                           phone: _phoneController.text,
                           experienceYears:
                               int.tryParse(_experienceController.text) ?? 0,
-                          rating: 5.0, // Default rating
+                          rating: 5.0, 
                           isAvailable: true,
                         );
                         viewModel.addBarber(barber);

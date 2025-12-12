@@ -21,7 +21,7 @@ class _CusttomcardState extends State<Custtomcard> {
 
   @override
   Widget build(BuildContext context) {
-    // تأخير الأنيميشن بناءً على الـ index
+
     final delay = widget.index * 100;
 
     return FadeInUp(
@@ -59,7 +59,7 @@ class _CusttomcardState extends State<Custtomcard> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  // الصورة مع Fade In Animation
+
                   Expanded(
                     child: AnimatedFadeInImage(
                       imagePath: widget.view.images!,
@@ -70,7 +70,7 @@ class _CusttomcardState extends State<Custtomcard> {
                     ),
                   ),
                   SizedBox(height: 8.h),
-                  // النص مع تأثير
+
                   Text(
                     widget.view.servicename!,
                     textAlign: TextAlign.center,

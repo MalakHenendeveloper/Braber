@@ -25,7 +25,7 @@ class HomeSuccessState extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Header مع Fade In Animation
+
           FadeInDown(
             duration: const Duration(seconds: 2),
             child: Row(
@@ -73,7 +73,7 @@ class HomeSuccessState extends StatelessWidget {
             ),
           ),
           SizedBox(height: 10.h),
-          // Services Title
+
           FadeInLeft(
             duration: const Duration(milliseconds: 600),
             delay: const Duration(milliseconds: 300),
@@ -83,7 +83,7 @@ class HomeSuccessState extends StatelessWidget {
             ),
           ),
           SizedBox(height: 10.h),
-          // Services Grid
+
           Expanded(
             child: GridView.builder(
               physics: const BouncingScrollPhysics(),

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:animate_do/animate_do.dart';
 
-/// Fade in image widget with loading placeholder
 class AnimatedFadeInImage extends StatelessWidget {
   final String imagePath;
   final double? width;

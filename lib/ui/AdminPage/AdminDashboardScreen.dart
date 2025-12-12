@@ -5,7 +5,6 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:animate_do/animate_do.dart';
 import 'package:fl_chart/fl_chart.dart';
 
-/// لوحة تحكم Admin الرئيسية مع الإحصائيات والرسوم البيانية
 class AdminDashboardScreen extends StatelessWidget {
   const AdminDashboardScreen({super.key});
 
@@ -21,7 +20,6 @@ class AdminDashboardScreen extends StatelessWidget {
           children: [
             SizedBox(height: 40.h),
 
-            // Header
             FadeInDown(
               child: Text(
                 'Dashboard',
@@ -41,17 +39,14 @@ class AdminDashboardScreen extends StatelessWidget {
 
             SizedBox(height: 30.h),
 
-            // Statistics Cards
             _buildStatisticsCards(),
 
             SizedBox(height: 30.h),
 
-            // Bookings Chart
             _buildBookingsChart(),
 
             SizedBox(height: 30.h),
 
-            // Revenue Chart
             _buildRevenueChart(),
 
             SizedBox(height: 20.h),
@@ -428,7 +423,6 @@ class AdminDashboardScreen extends StatelessWidget {
   }
 }
 
-/// Statistics Card Widget
 class _StatCard extends StatelessWidget {
   final String title;
   final String value;

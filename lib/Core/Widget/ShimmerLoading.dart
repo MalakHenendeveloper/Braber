@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:shimmer/shimmer.dart';
 import 'package:braber/Core/Theme/AppColors.dart';
 
-/// Shimmer loading widget for creating skeleton screens
 class ShimmerLoading extends StatelessWidget {
   final double width;
   final double height;
@@ -33,7 +32,6 @@ class ShimmerLoading extends StatelessWidget {
   }
 }
 
-/// Shimmer loading for service cards in grid
 class ShimmerServiceCard extends StatelessWidget {
   const ShimmerServiceCard({super.key});
 
@@ -65,7 +63,6 @@ class ShimmerServiceCard extends StatelessWidget {
   }
 }
 
-/// Shimmer loading for list items
 class ShimmerListItem extends StatelessWidget {
   const ShimmerListItem({super.key});
 

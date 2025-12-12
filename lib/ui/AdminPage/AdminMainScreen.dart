@@ -6,7 +6,6 @@ import 'package:braber/ui/AdminPage/ManageBarbers/ManageBarbersScreen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-/// Main Admin Panel with Bottom Navigation
 class AdminMainScreen extends StatefulWidget {
   const AdminMainScreen({super.key});
 
@@ -99,7 +98,6 @@ class _AdminMainScreenState extends State<AdminMainScreen> {
   }
 }
 
-/// Placeholder for Barber Management Screen
 class _BarberManagementScreen extends StatelessWidget {
   const _BarberManagementScreen();
 
@@ -130,7 +128,6 @@ class _BarberManagementScreen extends StatelessWidget {
   }
 }
 
-/// Placeholder for Reports Screen
 class _ReportsScreen extends StatelessWidget {
   const _ReportsScreen();
 

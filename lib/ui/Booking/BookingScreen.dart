@@ -35,9 +35,8 @@ class _BookingScreenState extends State<BookingScreen> {
 
   void _handleBooking() async {
     setState(() {
-      // isLoading = true; // Removed local state
-      // isSuccess = false;
-      // isError = false;
+
+
     });
 
     LoadingDialog.show(context);
@@ -55,13 +54,13 @@ class _BookingScreenState extends State<BookingScreen> {
       await viewmodel.Bookservices(book);
 
       setState(() {
-        // isLoading = false;
+
       });
       LoadingDialog.hide(context);
     } catch (e) {
       setState(() {
-        // isLoading = false;
-        // isError = true;
+
+
       });
       LoadingDialog.hide(context);
       CustomToast.show(context,

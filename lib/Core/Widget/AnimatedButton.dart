@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:braber/Core/Theme/AppTheme.dart';
 
-/// زر متحرك مع حالات مختلفة (Normal, Loading, Success, Error)
 class AnimatedButton extends StatefulWidget {
   final String text;
   final VoidCallback? onPressed;

@@ -27,20 +27,6 @@ class AdminViewModel extends Cubit<AdminState> {
       });
     });
   }
-// Future<void> login() async {
-//   FirebaseFirestore.instance.collection('Admin').get().then((value) {
-//     value.docs.forEach((result) {
-//       // التحقق من الـ ID
-//       if (result.data()['id'] != email.text) {
-//         print('Error user'); // خطأ في الـ ID
-//       } else if (result.data()['password'] != password.text) {
-//         print('Error password'); // خطأ في كلمة المرور
-//       } else {
-//         print('Login successful'); // تسجيل الدخول ناجح
-//       }
-//     });
-//   }).catchError((error) {
-//     print('An error occurred: $error'); // التعامل مع الأخطاء
-//   });
-// }
+
+
 }

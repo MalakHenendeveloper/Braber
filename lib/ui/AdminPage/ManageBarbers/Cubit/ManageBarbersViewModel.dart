@@ -10,7 +10,6 @@ class ManageBarbersViewModel extends Cubit<ManageBarbersState> {
 
   ManageBarbersViewModel(this._repository) : super(BarbersInitial());
 
-  // Load Barbers
   void loadBarbers() {
     emit(BarbersLoading());
     _repository.getBarbers().listen(
@@ -23,19 +22,17 @@ class ManageBarbersViewModel extends Cubit<ManageBarbersState> {
     );
   }
 
-  // Add Barber
   Future<void> addBarber(BarberModel barber) async {
     try {
       emit(BarbersLoading());
       await _repository.addBarber(barber);
       emit(BarberOperationSuccess("Barber added successfully"));
-      loadBarbers(); // Reload list
+      loadBarbers(); 
     } catch (e) {
       emit(BarbersError(e.toString()));
     }
   }
 
-  // Update Barber
   Future<void> updateBarber(BarberModel barber) async {
     try {
       emit(BarbersLoading());
@@ -47,7 +44,6 @@ class ManageBarbersViewModel extends Cubit<ManageBarbersState> {
     }
   }
 
-  // Delete Barber
   Future<void> deleteBarber(String id) async {
     try {
       emit(BarbersLoading());
